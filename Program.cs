@@ -255,8 +255,6 @@ namespace laba10_kuzmina_C
             arena.AddUnit(new Archer("Леголас"));
             arena.StastBattle();
 
-
-
             Console.ReadLine();
         }
         //static async Task BoilWaterAsync()
